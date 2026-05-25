@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>男性への恋愛感情の見極め</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Zen Kaku Gothic New"', 'sans-serif'],
+                    },
+                    colors: {
+                        level1: '#3b82f6', // Blue
+                        level2: '#10b981', // Emerald
+                        level3: '#f59e0b', // Amber
+                        level4: '#ec4899', // Pink
+                        level5: '#e11d48', // Rose/Red
+                    },
+                    boxShadow: {
+                        'up': '0 -4px 6px -1px rgba(0, 0, 0, 0.05), 0 -2px 4px -1px rgba(0, 0, 0, 0.03)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #e2e8f0; /* PC閲覧時の背景色 */
+            -webkit-font-smoothing: antialiased;
+        }
+        /* スクロールバー非表示（スッキリ見せるため） */
+        ::-webkit-scrollbar { width: 0px; background: transparent; }
+        
+        .diagonal-stripes {
+            background-image: repeating-linear-gradient(
+                45deg,
+                rgba(255, 255, 255, 0.2),
+                rgba(255, 255, 255, 0.2) 10px,
+                transparent 10px,
+                transparent 20px
+            );
+        }
+        .level-card {
+            border-radius: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05);
+            background: white;
+            overflow: hidden;
+            position: relative;
+        }
+    </style>
+</head>
+<body class="text-slate-800 font-sans">
+
+    <!-- スマホサイズ（最大幅480px）に固定したメインコンテナ -->
+    <main class="max-w-[480px] mx-auto bg-[#f8fafc] min-h-screen relative shadow-2xl pb-10">
+        
+        <!-- Hero Section -->
+        <div class="px-5 pt-10 pb-8 bg-white rounded-b-[32px] shadow-sm relative z-10">
+            <h1 class="text-2xl font-black text-center leading-tight mb-6">
+                未婚女性からの<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-rose-600 text-3xl">恋愛感情の見極め</span>
+            </h1>
+
+            <!-- Conclusion Panel -->
+            <div class="bg-slate-900 rounded-2xl p-5 text-white relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-rose-500 rounded-full blur-[50px] opacity-20"></div>
+                <div class="inline-block bg-rose-500 text-white text-[10px] font-bold px-2 py-1 rounded mb-3">最重要結論</div>
+                <p class="text-sm text-slate-300 mb-2">単発の行動ではなく…</p>
+                <p class="text-lg font-bold leading-snug">
+                    女性側がどれだけ<br>
+                    <span class="text-rose-400 text-xl border-b-2 border-rose-400">“自分から”</span><br>
+                    関係を深めようとしているか
+                </p>
+            </div>
+        </div>
+
+        <div class="px-5 mt-8 mb-10">
+            <h2 class="text-center text-xs font-bold text-slate-500 tracking-wider mb-4">特に精度が高い4つの指標</h2>
+            <div class="grid grid-cols-2 gap-3">
+                <div class="bg-white p-3 rounded-xl shadow-sm border border-slate-100 flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-xl shrink-0">⏱️</div>
+                    <div class="font-bold text-sm">時間投資</div>
+                </div>
+                <div class="bg-white p-3 rounded-xl shadow-sm border border-slate-100 flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-rose-50 flex items-center justify-center text-xl shrink-0">🔒</div>
+                    <div class="font-bold text-sm">排他性</div>
+                </div>
+                <div class="bg-white p-3 rounded-xl shadow-sm border border-slate-100 flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-emerald-50 flex items-center justify-center text-xl shrink-0">📏</div>
+                    <div class="font-bold text-sm">距離縮小</div>
+                </div>
+                <div class="bg-white p-3 rounded-xl shadow-sm border border-slate-100 flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-amber-50 flex items-center justify-center text-xl shrink-0">🔄</div>
+                    <div class="font-bold text-sm">継続性</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="px-4">
+            <!-- 縦スクロールを促す指示 -->
+            <div class="text-center mb-6">
+                <p class="text-xs font-bold text-slate-400">熱量レベルごとの行動変化<br>↓ 下へスクロール ↓</p>
+            </div>
+
+            <div class="level-card border-t-4 border-level1">
+                <div class="bg-blue-50/50 p-5 border-b border-blue-100">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="bg-level1 text-white text-[10px] font-black px-2 py-0.5 rounded">LEVEL 1</span>
+                        <span class="text-xs font-bold text-slate-500">恋愛とは限らない</span>
+                    </div>
+                    <h3 class="text-2xl font-black text-slate-800">好印象</h3>
+                    <p class="text-sm font-medium text-blue-700 mt-2 bg-blue-100/50 inline-block px-3 py-1 rounded-full">「感じ良い」「安心」「話しやすい」</p>
+                </div>
+                
+                <div class="p-5 space-y-5">
+                    <div>
+                        <div class="flex items-center gap-2 mb-2 font-bold text-slate-800"><span class="text-lg">📱</span> LINE・連絡</div>
+                        <div class="bg-slate-50 p-3 rounded-lg text-sm space-y-2">
+                            <p class="flex gap-2"><span class="text-blue-500">○</span> 普通に返る / 絵文字あり</p>
+                            <p class="flex gap-2"><span class="text-blue-500">○</span> 質問返しがある</p>
+                            <p class="flex gap-2 text-slate-500"><span class="text-slate-400">△</span> 向こう発信は少なく用事ベース</p>
+                            <p class="flex gap-2 text-slate-500"><span class="text-slate-400">△</span> 返信速度は安定しない</p>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2 mb-2 font-bold text-slate-800"><span class="text-lg">🗣️</span> 会う・会話</div>
+                        <div class="bg-slate-50 p-3 rounded-lg text-sm space-y-2">
+                            <p class="flex gap-2"><span class="text-blue-500">○</span> よく笑う / リアクション良い</p>
+                            <p class="flex gap-2"><span class="text-blue-500">○</span> 「すごいですね」「優しい」と褒める</p>
+                            <p class="flex gap-2"><span class="text-blue-500">○</span> 二人でランチ・カフェ・飲み</p>
+                        </div>
+                        <p class="text-[10px] text-slate-400 mt-2 text-right">※職場や趣味コミュニティでは恋愛確定ではない</p>
+                    </div>
+                </div>
+
+                <!-- 誤認注意パネル -->
+                <div class="bg-red-50 p-5 border-t border-red-100">
+                    <h4 class="font-bold text-red-700 mb-2 flex items-center gap-1 text-sm"><span class="text-base">⚠️</span> 最も危険な誤認トラップ</h4>
+                    <div class="flex flex-wrap gap-1.5 mb-2">
+                        <span class="bg-white border border-red-200 text-red-600 px-2 py-1 rounded text-[10px] font-bold shadow-sm">ハート絵文字</span>
+                        <span class="bg-white border border-red-200 text-red-600 px-2 py-1 rounded text-[10px] font-bold shadow-sm">毎日LINE</span>
+                        <span class="bg-white border border-red-200 text-red-600 px-2 py-1 rounded text-[10px] font-bold shadow-sm">長文返信</span>
+                        <span class="bg-white border border-red-200 text-red-600 px-2 py-1 rounded text-[10px] font-bold shadow-sm">相談</span>
+                    </div>
+                    <p class="text-xs text-red-800 font-medium leading-relaxed">
+                        女性は「コミュニケーションが快適」というだけで、これらをかなりやります。<span class="font-bold border-b border-red-300">恋愛感情と勘違いしないこと。</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="level-card border-t-4 border-level2">
+                <div class="bg-emerald-50/50 p-5 border-b border-emerald-100">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="bg-level2 text-white text-[10px] font-black px-2 py-0.5 rounded">LEVEL 2</span>
+                        <span class="text-xs font-bold text-slate-500">恋愛入口</span>
+                    </div>
+                    <h3 class="text-2xl font-black text-slate-800">「また会いたい」が発生</h3>
+                    <p class="text-sm font-medium text-emerald-700 mt-2 bg-emerald-100/50 inline-block px-3 py-1 rounded-full">この人との時間、楽しい</p>
+                </div>
+                
+                <div class="p-5 space-y-6">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <div class="font-bold text-slate-800 flex items-center gap-2"><span class="text-lg">🔄</span> 女性側からの発信増加</div>
+                            <span class="text-[10px] bg-emerald-100 text-emerald-800 px-1.5 py-0.5 rounded font-bold">重要</span>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="bg-slate-50 p-3 rounded-lg text-sm border-l-2 border-emerald-400">
+                                <p class="font-bold text-emerald-700 mb-1">LINEの質が変化</p>
+                                <p class="text-slate-600">用事なしLINE、写真・ネタ共有が<span class="font-bold text-slate-800">向こうから増える</span>。</p>
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-lg text-sm border-l-2 border-emerald-400">
+                                <p class="font-bold text-emerald-700 mb-1">会う提案</p>
+                                <p class="text-slate-600">「今度ここ行きたい」「おすすめ教えて」など<span class="font-bold text-slate-800">向こう主導</span>になる。</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-emerald-800 rounded-xl p-4 text-white relative overflow-hidden shadow-inner">
+                        <div class="absolute inset-0 diagonal-stripes opacity-10"></div>
+                        <div class="relative z-10">
+                            <p class="text-[10px] font-bold text-emerald-300 mb-1">🔥 強いサイン</p>
+                            <p class="font-bold text-lg mb-1">会話継続欲（繋がっていたい）</p>
+                            <p class="text-xs text-emerald-50 leading-relaxed">
+                                「もう寝る？」「まだ起きてる？」と終了を伸ばす。スタンプで続ける、深夜化する。
+                            </p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="font-bold text-slate-800 flex items-center gap-2 mb-2 text-sm">💡 心理投資のサイン</div>
+                        <p class="text-xs text-slate-600 bg-slate-50 p-2 rounded">
+                            髪、服、体調など<span class="font-bold">小さな変化への反応</span>や、過去の発言を記憶している。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="level-card border-t-4 border-level3">
+                <div class="bg-amber-50/50 p-5 border-b border-amber-100">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="bg-level3 text-white text-[10px] font-black px-2 py-0.5 rounded">LEVEL 3</span>
+                        <span class="text-xs font-bold text-slate-500">恋愛濃度UP</span>
+                    </div>
+                    <h3 class="text-2xl font-black text-slate-800">特別扱い</h3>
+                    <p class="text-sm font-medium text-amber-700 mt-2 bg-amber-100/50 inline-block px-3 py-1 rounded-full">他男性と少し違う扱いが始まる</p>
+                </div>
+                
+                <div class="p-5 grid grid-cols-1 gap-3">
+                    <div class="border border-amber-200 rounded-xl p-3 bg-white shadow-sm">
+                        <div class="flex justify-between items-start mb-1">
+                            <h4 class="font-bold text-amber-800 text-sm">⏱️ 優先順位</h4>
+                            <span class="text-[9px] bg-red-100 text-red-700 px-1.5 py-0.5 rounded font-bold">かなり重要</span>
+                        </div>
+                        <p class="text-xs text-slate-600">忙しくても返信・睡眠を削る・あなた優先で予定調整。興味ない男性に長期的時間投資はしにくい。</p>
+                    </div>
+
+                    <div class="border border-amber-200 rounded-xl p-3 bg-white shadow-sm">
+                        <div class="flex justify-between items-start mb-1">
+                            <h4 class="font-bold text-amber-800 text-sm">🔒 排他性</h4>
+                            <span class="text-[9px] bg-amber-100 text-amber-700 px-1.5 py-0.5 rounded font-bold">強い</span>
+                        </div>
+                        <p class="text-xs text-slate-600">他女性を探る、元カノ話、「モテそう」「誰と行くの？」。自分の立ち位置を確認している。</p>
+                    </div>
+
+                    <div class="border border-amber-200 rounded-xl p-3 bg-white shadow-sm">
+                        <div class="flex justify-between items-start mb-1">
+                            <h4 class="font-bold text-amber-800 text-sm">🗣️ 深い自己開示</h4>
+                            <span class="text-[9px] bg-slate-100 text-slate-600 px-1.5 py-0.5 rounded">恋愛寄り</span>
+                        </div>
+                        <p class="text-xs text-slate-600">家族、コンプレックス、過去の恋愛、将来の不安。弱みを見せる＝信頼＋特別感。</p>
+                    </div>
+
+                    <div class="border border-amber-200 rounded-xl p-3 bg-white shadow-sm">
+                        <div class="flex justify-between items-start mb-1">
+                            <h4 class="font-bold text-amber-800 text-sm">✨ 会う時の変化・空気感</h4>
+                        </div>
+                        <p class="text-xs text-slate-600"><span class="font-bold text-slate-800">あなたと会う時だけ</span>オシャレ度UP（メイク・香水）。帰り際ゆっくり、二軒目OKなど「終わりたくない」空気。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="level-card border-t-4 border-level4">
+                <div class="bg-pink-50/50 p-5 border-b border-pink-100 relative overflow-hidden">
+                    <div class="absolute -right-4 -top-4 text-6xl opacity-10">💕</div>
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="bg-level4 text-white text-[10px] font-black px-2 py-0.5 rounded">LEVEL 4</span>
+                        <span class="text-xs font-bold text-slate-500">本人も自覚あり</span>
+                    </div>
+                    <h3 class="text-2xl font-black text-slate-800">恋愛感情かなり濃厚</h3>
+                </div>
+                
+                <div class="p-5 space-y-4">
+                    <div class="flex gap-3">
+                        <div class="w-1 bg-pink-300 rounded-full shrink-0"></div>
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800 mb-1 flex items-center gap-2">🌃 二人時間の質が変わる <span class="text-[9px] bg-pink-100 text-pink-700 px-1 rounded">強い</span></h4>
+                            <p class="text-xs text-slate-600">夜、長時間、遠出、イベント、景色系。“目的”より<span class="font-bold text-pink-600">“一緒にいたい”</span>寄りになる。</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-3">
+                        <div class="w-1 bg-rose-400 rounded-full shrink-0"></div>
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800 mb-1 flex items-center gap-2">🤝 身体距離 <span class="text-[9px] bg-rose-100 text-rose-700 px-1 rounded">かなり重要</span></h4>
+                            <p class="text-xs text-slate-600">距離が近い、肩に触る、ツッコミ接触、見つめる、歩幅を合わせる。<span class="font-bold text-rose-600">女性側からなら非常に強い。</span></p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-3">
+                        <div class="w-1 bg-pink-300 rounded-full shrink-0"></div>
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800 mb-1 flex items-center gap-2">💓 恋愛匂わせ＆感情変動 <span class="text-[9px] bg-pink-100 text-pink-700 px-1 rounded">強い</span></h4>
+                            <p class="text-xs text-slate-600">「彼女できそう」「付き合ったら〜」と空気を試す。返信遅延や会えない寂しさで感情が動く。</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-3">
+                        <div class="w-1 bg-pink-300 rounded-full shrink-0"></div>
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800 mb-1 flex items-center gap-2">📢 周囲巻き込み <span class="text-[9px] bg-pink-100 text-pink-700 px-1 rounded">強い</span></h4>
+                            <p class="text-xs text-slate-600">友達に話す、「仲良いって言われる」等、関係を現実化し始めている。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="level-card bg-level5 text-white shadow-[0_10px_30px_rgba(225,29,72,0.3)]">
+                <div class="absolute inset-0 bg-gradient-to-br from-red-600 to-rose-900 z-0"></div>
+                <div class="absolute inset-0 diagonal-stripes opacity-5 z-0"></div>
+                
+                <div class="relative z-10 p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <div>
+                            <span class="bg-white text-level5 text-[10px] font-black px-2 py-0.5 rounded shadow-sm">MAX LEVEL 5</span>
+                        </div>
+                        <div class="text-3xl">🔥</div>
+                    </div>
+                    <h3 class="text-3xl font-black mb-1">かなり高確率</h3>
+                    <p class="text-sm font-bold text-red-200 mb-6">女性側が“関係を進めたい”可能性大</p>
+
+                    <div class="space-y-3">
+                        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3 border border-white/20">
+                            <div class="flex justify-between items-center mb-1">
+                                <h4 class="font-bold text-sm">会いたがる（理由が薄い）</h4>
+                                <span class="text-[9px] bg-white text-red-700 px-1.5 py-0.5 rounded font-black">非常に強い</span>
+                            </div>
+                            <p class="text-xs text-white/80">「会いたくなった」「声聞きたい」＝“あなた自身”への欲求</p>
+                        </div>
+
+                        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3 border border-white/20">
+                            <div class="flex justify-between items-center mb-1">
+                                <h4 class="font-bold text-sm">未来前提</h4>
+                                <span class="text-[9px] bg-white text-red-700 px-1.5 py-0.5 rounded font-black">非常に強い</span>
+                            </div>
+                            <p class="text-xs text-white/80">数ヶ月先の予定、季節イベント、旅行。感情が深いほど“継続前提”になる。</p>
+                        </div>
+
+                        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3 border border-white/20">
+                            <div class="flex justify-between items-center mb-1">
+                                <h4 class="font-bold text-sm">スキンシップ自発</h4>
+                                <span class="text-[9px] bg-red-200 text-red-900 px-1.5 py-0.5 rounded font-black">かなり強い</span>
+                            </div>
+                            <p class="text-xs text-white/80">手、腕、距離ゼロ。女性主導ならかなり温度が高い。</p>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-3">
+                            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3 border border-white/20">
+                                <h4 class="font-bold text-xs mb-1">独占欲</h4>
+                                <p class="text-[10px] text-white/80">他女性で不機嫌、優先確認、休日の確認</p>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3 border border-white/20">
+                                <h4 class="font-bold text-xs mb-1">関係性確認</h4>
+                                <p class="text-[10px] text-white/80">「私たちどういう関係？」等、核心に近い</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="px-4 mt-12">
+            
+            <h2 class="text-center font-black text-lg text-slate-800 mb-6 flex items-center justify-center gap-2">
+                <span class="w-8 h-px bg-slate-300"></span>
+                精度が高い判断軸
+                <span class="w-8 h-px bg-slate-300"></span>
+            </h2>
+
+            <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 mb-8">
+                <ul class="space-y-4">
+                    <li class="flex gap-3">
+                        <div class="w-6 h-6 rounded-full bg-slate-800 text-white flex items-center justify-center font-bold text-xs shrink-0">1</div>
+                        <div>
+                            <p class="font-bold text-sm">女性側の自発性 <span class="text-[9px] bg-rose-100 text-rose-700 px-1 rounded ml-1">最重要</span></p>
+                            <p class="text-xs text-slate-500 mt-1">向こう発信、会いたがる、話題を作る。受け身だけでは弱い。</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-3">
+                        <div class="w-6 h-6 rounded-full bg-slate-200 text-slate-600 flex items-center justify-center font-bold text-xs shrink-0">2</div>
+                        <div>
+                            <p class="font-bold text-sm">時間投資</p>
+                            <p class="text-xs text-slate-500 mt-1">恋愛感情は時間に出る。深夜、長時間、頻度、優先順位。</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-3">
+                        <div class="w-6 h-6 rounded-full bg-slate-200 text-slate-600 flex items-center justify-center font-bold text-xs shrink-0">3</div>
+                        <div>
+                            <p class="font-bold text-sm">排他性</p>
+                            <p class="text-xs text-slate-500 mt-1">嫉妬、他女性確認、特別扱い要求。</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-3">
+                        <div class="w-6 h-6 rounded-full bg-slate-200 text-slate-600 flex items-center justify-center font-bold text-xs shrink-0">4</div>
+                        <div>
+                            <p class="font-bold text-sm">距離縮小</p>
+                            <p class="text-xs text-slate-500 mt-1">心理・身体・未来、全部で近づこうとするか。</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Premise & Core Truth -->
+            <div class="bg-slate-900 rounded-2xl text-white overflow-hidden shadow-xl">
+                <div class="p-5 border-b border-slate-700">
+                    <div class="flex items-center gap-2 mb-2">
+                        <span class="text-xl">💡</span>
+                        <h3 class="font-bold text-sm text-slate-300">推測（前提）</h3>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-3">
+                        女性は恋愛感情があっても「恥ずかしい」「拒絶が怖い」「関係を壊したくない」等の理由で抑制する場合があります。
+                    </p>
+                    <div class="bg-slate-800 p-3 rounded-lg border-l-2 border-indigo-500">
+                        <p class="text-xs font-bold text-indigo-300">そのため、“明確な告白”より「継続的な投資」を見る方が精度が高い。</p>
+                    </div>
+                </div>
+                
+                <div class="p-5 bg-gradient-to-b from-slate-900 to-black">
+                    <div class="mb-4">
+                        <p class="text-[10px] font-bold text-rose-400 mb-1">【意見】最も危険な罠</p>
+                        <p class="text-sm font-bold bg-rose-950/50 p-2 rounded border border-rose-900">
+                            “好意的コミュ力” を “恋愛感情” と誤認すること。
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <p class="text-[10px] font-bold text-emerald-400 mb-1">本当に恋愛感情が強い時の「本質」</p>
+                        <div class="border border-emerald-500/30 p-4 rounded-xl bg-emerald-950/20 text-center">
+                            <p class="text-lg font-black text-white leading-tight">
+                                「あなたへの優先順位」が<br>
+                                <span class="text-emerald-400 border-b-2 border-emerald-400">目に見えて変わる。</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>
